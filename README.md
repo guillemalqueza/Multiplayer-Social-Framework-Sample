@@ -17,8 +17,8 @@ The `Demo` map opens a social menu (`WBP_SocialManager`) with one panel for each
 | Panel | What you can try |
 |---|---|
 | **Authentication** (`WBP_Panel_Auth`) | Log in to EOS and Discord, including Discord provisional accounts and EOS external auth. |
-| **Sessions** (`WBP_Panel_Sessions`) | Create lobbies with a chosen capacity, search for them, join and leave. Accept or decline pending invitations. |
-| **Friends & Chat** (`WBP_Panel_Friends`) | Epic and Discord friend lists with status and avatars. Invite friends to your lobby, use lobby chat and send direct messages. |
+| **Sessions** (`WBP_Panel_Sessions`) | Create lobbies with a chosen capacity, search for them, join and leave. Accept or decline pending invitations, or join from the Epic overlay. |
+| **Friends & Chat** (`WBP_Panel_Friends`) | Epic and Discord friend lists with live status, and avatars on Discord. Invite friends to your lobby. Lobby chat and direct messages are available with Discord. |
 | **Voice** (`WBP_Panel_Voice`) | Select input and output devices, adjust volume, configure echo cancellation, automatic gain control and noise suppression, mute and deafen, and set each participant's volume and mute. |
 
 All widgets are in `Content/Blueprints`.
@@ -27,7 +27,7 @@ All widgets are in `Content/Blueprints`.
 
 - **Unreal Engine 5.7**
 - A C++ development environment set up for Unreal Engine
-- The **Discord Social SDK Unreal plugin** (`DiscordPartnerSDK`). It is not included in this repository (see below).
+- The **Discord Social SDK Unreal plugin** (`DiscordPartnerSDK`), tested with 1.11.25943. It is not included in this repository (see below).
 - An **Epic Developer Portal** product and a **Discord application** of your own
 - For Android: Android Studio with the SDK, NDK and JDK versions required by your Unreal Engine version
 
@@ -89,4 +89,5 @@ Multiplayer features need at least two players. To test on a single computer:
 
 | Sample | Multiplayer Social Framework | Unreal Engine |
 |---|---|---|
+| [v0.2.0](https://github.com/guillemalqueza/Multiplayer-Social-Framework-Sample/releases/tag/v0.2.0) | [v0.2.0](https://github.com/guillemalqueza/Multiplayer-Social-Framework/releases/tag/v0.2.0) | 5.7 |
 | [v0.1.0](https://github.com/guillemalqueza/Multiplayer-Social-Framework-Sample/releases/tag/v0.1.0) | [v0.1.0](https://github.com/guillemalqueza/Multiplayer-Social-Framework/releases/tag/v0.1.0) | 5.7 |
